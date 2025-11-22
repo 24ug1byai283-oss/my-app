@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Buy milk"
+    },
+    {
+      "id": "6736",
+      "title": "study"
+    }
+  ],
+  "routines": [
+    {
+      "id": "1",
+      "name": "Morning Exercise"
+    },
+    {
+      "id": "675d",
+      "name": "evening"
+    },
+    {
+      "id": "3eed",
+      "name": "eight"
+    }
+  ]
+}
